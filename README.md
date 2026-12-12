@@ -1,4 +1,5 @@
 # PIRAXIS
+![PIRAXIS](https://cmrspiraxis.com/img/hero-station-og.jpg)
 
 **Your AI. Your memory. Your home.**
 
