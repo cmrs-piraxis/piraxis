@@ -3,7 +3,7 @@
 
 **Your AI. Your memory. Your home.**
 
-PIRAXIS is a local-first AI workspace designed for non-developers.
+PIRAXIS is a personal AI platform that runs on your computer. No coding is needed to get started. We’re also developing dedicated crews for software development and engineering, designed to work with codebases, investigate bugs, and run tests.
 
 Instead of locking your work and memory inside a single cloud chat, PIRAXIS separates the **engine** from the **workspace**:
 
@@ -22,12 +22,12 @@ Instead of locking your work and memory inside a single cloud chat, PIRAXIS sepa
 
 ## Explore
 
-- Website: [cmrspiraxis.com](https://cmrspiraxis.com)
-- Architecture overview (RU/EN): [PIRAXIS Scheme](https://cmrspiraxis.com/schemes/Pepelac-PIRAXIS-RU-EN)
+- Website: [cmrspiraxis.com](https://cmrspiraxis.com/)
+- Architecture overview: [PIRAXIS Scheme](https://cmrspiraxis.com/schemes/Pepelac-PIRAXIS-RU-EN). Click **EN** on the page to view it in English.
 
 ## Join the Early Beta
 
-We are preparing Wave 1 and looking for early testers who want a private, persistent AI workspace without writing code.
+The beta is not yet available for download.
 
-- **Star & Watch** this repository to get notified as soon as the first beta release drops.
-- Open an **Issue** if you'd like to share your use case or join the early tester wave.
+- **Apply by email:** Visit [cmrspiraxis.com](https://cmrspiraxis.com/) and open the beta section for instructions on how to apply.
+- **Follow project updates:** Select **Watch** on this GitHub repository.
