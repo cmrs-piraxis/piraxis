@@ -1,14 +1,32 @@
-# PIRAXIS
+# PROJECT PIRAXIS
 
 ![PIRAXIS](https://cmrspiraxis.com/img/hero-station-og.jpg)
 
-**Your AI. Your memory. Your home.**
+## Personal AI Ecosystem
+
+**Your home. Your intelligence. Your memory. Your rules.**
+
+**Твой дом. Твой интеллект. Твоя память. Твои правила.**
+
+At the center of this ecosystem is the human being, not artificial intelligence.
+В центре этой экосистемы находится человек, а не искусственный интеллект.
 
 > Intelligence may exceed a human in abilities, but not in authority.
 
 PIRAXIS is like a cloud artificial intelligence, only your own: personal, home-based, and under your control. It is not only local, it is hybrid. For certain tasks the crew can go out to external clouds, for example Google or other services, take information and return home. Personal memory and documents stay in the estate by default. External data transfer is controlled by the owner. An external service receives only the minimal necessary data package, without intentional disclosure of the owner's identity and without home memory. It is a downloadable personal AI estate for ordinary people, and it can also be used by professionals and for business. The architecture allows capabilities to expand through new motors, cabinets and tools, so the estate can grow toward everything a computer and artificial intelligence can do. Motors can be changed for specialists for any purpose: a whole magazine of motors can be loaded, for example coders and controllers, analysts and writers, engineers and checkers. It is not another cloud chat and not a box of disconnected tools. It is a home where a small crew lives with your memory, projects, documents and rules, while external programs work in the yard and cloud models stay behind the fence.
 
 > Others build tools. PIRAXIS builds a home.
+
+## PROJECT PIRAXIS ecosystem
+
+PROJECT PIRAXIS is the common name of the whole project and technological ecosystem. PIRAXIS remains the main brand, with its existing logo, domain and estate.
+
+- **PIRAXIS Core** — the architectural core.
+- **PIRAXIS Estate** — the personal AI estate.
+- **PIRAXIS Steward** — installation, computer diagnostics, updates and service.
+- **PIRAXIS Tumbler** — the physical manipulator.
+- **PIRAXIS NovaCloud** — external computing resources under the owner's control.
+- **PIRAXIS Network** — the future network of personal estates.
 
 ![PIRAXIS is the center of your AI home](assets/piraxis-center.svg)
 
