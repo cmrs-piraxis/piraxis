@@ -46,7 +46,7 @@ Three honest roads of strength:
 
 ## Status
 
-PIRAXIS is in active construction. The first downloadable beta is planned for up to 20 people, free of charge, after the safety acceptance gates. The beta is not yet available for download.
+PIRAXIS is in active construction. The first downloadable beta is planned for up to 20 people, free of charge, after the safety acceptance gates. The platform release is planned by summer 2027. The beta is not yet available for download.
 
 - Website: [cmrspiraxis.com](https://cmrspiraxis.com/)
 - Engineering scheme: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
