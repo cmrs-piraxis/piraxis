@@ -4,6 +4,8 @@
 
 **Your AI. Your memory. Your home.**
 
+> Intelligence may exceed a human in abilities, but not in authority.
+
 PIRAXIS is like a cloud artificial intelligence, only your own: personal, home-based, and under your control. It is not only local, it is hybrid. For certain tasks the crew can go out to external clouds, for example Google or other services, take information and return home. Personal memory and documents stay in the estate by default. External data transfer is controlled by the owner. An external service receives only the minimal necessary data package, without intentional disclosure of the owner's identity and without home memory. It is a downloadable personal AI estate for ordinary people, and it can also be used by professionals and for business. The architecture allows capabilities to expand through new motors, cabinets and tools, so the estate can grow toward everything a computer and artificial intelligence can do. Motors can be changed for specialists for any purpose: a whole magazine of motors can be loaded, for example coders and controllers, analysts and writers, engineers and checkers. It is not another cloud chat and not a box of disconnected tools. It is a home where a small crew lives with your memory, projects, documents and rules, while external programs work in the yard and cloud models stay behind the fence.
 
 > Others build tools. PIRAXIS builds a home.
@@ -21,12 +23,29 @@ Four principles:
 
 ## What lives inside
 
-- A crew of four residents — Aelita, Vera, Mars and Chad — plus Junior.
+- One estate, many windows: phone, tablet, computer, watch and glasses open the same estate with one memory. Access can be revoked if a device is lost.
+- A crew of four residents — Aelita, Vera, Mars and Chad — and twelve assistants in named brigades. Junior is assistant No. 12, Aelita's technical adjutant, with his own dialogue and archive.
 - Each resident has their own duties, memory, cabinet and brigade of three specialised assistants. A single assistant application has many abilities in one head; PIRAXIS divides the work between four residents so it can be checked and, depending on the equipment, run sequentially or in parallel. For example, one resident can work with social networks and public texts, another with the computer, code and documents, another with analysis and memory, another with criticism, safety and validation. The owner sees who does what, who remembers what, and who is responsible for the result.
 - Four dialogue windows and one common crew room.
 - Personal cabinets with archives, a life map and a notebook from diary to projects.
 - Rooms as prisms: the same crew looks at business, smart home, family, health, study or personal life through different settings, while one home memory remains.
 - A Constitution above every room: the Decalogue, the drama triangle, a weapons ban, the owner's final word and an independent STOP.
+
+## Memory the owner can see
+
+The owner has a “What I remember” view: sources, dates, links, contradictions, correction and deletion of memories. The owner should see which materials were used to prepare an answer.
+
+## Safety of action
+
+If a connection breaks, the estate must not repeat an already completed action: it must not send the same letter again, pay for the same purchase again, or execute the same assignment twice.
+
+Three independent stops are provided: stop one assignment; emergency stop of all executive activity; stop paid external computing.
+
+## Portability and owner independence
+
+The estate can be backed up encrypted and restored on a new computer with personalities, memory, documents and history preserved. Two active copies must not work at the same time. Even if a licence ends, the owner keeps the provided access to their own data and can take it away.
+
+A buyer receives a clean estate: without our conversations, documents, keys, journals or test assignments.
 
 ## The yard and the fence
 
@@ -46,7 +65,7 @@ Three honest roads of strength:
 
 ## Status
 
-PIRAXIS is in active construction. The first downloadable beta is planned for up to 20 people, free of charge, after the safety acceptance gates. The platform release is planned by summer 2027. The beta is not yet available for download.
+PIRAXIS is in active construction. Built, tested and awaiting verification are stated separately; open dialogue windows alone do not prove a real intellectual crew conversation. All 23 safety criteria remain mandatory before release. The first downloadable beta is planned for up to 20 people, free of charge, after the safety acceptance gates. The platform release is planned by summer 2027. The beta is not yet available for download.
 
 - Website: [cmrspiraxis.com](https://cmrspiraxis.com/)
 - Engineering scheme: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
