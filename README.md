@@ -4,12 +4,15 @@
 
 ## Personal AI Ecosystem
 
-**Your home. Your intelligence. Your memory. Your rules.**
+**Your Intelligence. Your Memory. Your Rules.**
 
-**Твой дом. Твой интеллект. Твоя память. Твои правила.**
+**Твой интеллект. Твоя память. Твои правила.**
 
-At the center of this ecosystem is the human being, not artificial intelligence.
-В центре этой экосистемы находится человек, а не искусственный интеллект.
+At the center is the human being, not artificial intelligence.
+В центре человек, а не искусственный интеллект.
+
+Not another AI. Not another chatbot. Not another cloud.
+A personal AI ecosystem that belongs to the human being.
 
 > Intelligence may exceed a human in abilities, but not in authority.
 
@@ -21,12 +24,8 @@ PIRAXIS is like a cloud artificial intelligence, only your own: personal, home-b
 
 PROJECT PIRAXIS is the common name of the whole project and technological ecosystem. PIRAXIS remains the main brand, with its existing logo, domain and estate.
 
-- **PIRAXIS Core** — the architectural core.
 - **PIRAXIS Estate** — the personal AI estate.
-- **PIRAXIS Steward** — installation, computer diagnostics, updates and service.
-- **PIRAXIS Tumbler** — the physical manipulator.
-- **PIRAXIS NovaCloud** — external computing resources under the owner's control.
-- **PIRAXIS Network** — the future network of personal estates.
+- **PIRAXIS Tumbler** — the physical interface.
 
 ![PIRAXIS is the center of your AI home](assets/piraxis-center.svg)
 
