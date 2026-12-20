@@ -1,5 +1,9 @@
 # PIRAXIS Engineering Scheme
 
+![PIRAXIS Architecture](../assets/piraxis-architecture.svg)
+
+Proposed Architecture · Under Development. Intelligence may exceed a human in abilities, but not in authority.
+
 Status: draft for owner approval, 2026-12-20. This document describes the intended architecture and the current acceptance state. It does not claim that every mechanism is already proven in the live platform.
 
 ## TL;DR
