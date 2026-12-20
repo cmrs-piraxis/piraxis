@@ -8,6 +8,10 @@ PIRAXIS is like a cloud artificial intelligence, only your own: personal, home-b
 
 > Others build tools. PIRAXIS builds a home.
 
+![PIRAXIS is the center of your AI home](assets/piraxis-center.svg)
+
+PIRAXIS is the center of your AI home. The crew and memory live inside the estate. External applications live in the yard: social networks, video, music, documents, smart home, code and other tools of the owner. The crew learns to use these tools through the gate and quarantine, brings the result home into the project archive, and finishes the work with home tools. If the estate cannot do something today, it can learn the skill tomorrow. Tools may change. The home, crew and memory remain.
+
 Four principles:
 
 - **Identity ≠ Engine** — personality is not the intellectual motor.
